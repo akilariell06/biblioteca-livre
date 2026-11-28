@@ -11,6 +11,8 @@ export default function NovoLivro() {
   const [autor, setAutor] = useState("");
   const [categoria, setCategoria] = useState("");
   const [link, setLink] = useState("");
+  const [capa, setCapa] = useState("");
+  const [descricao, setDescricao] = useState("");
 
   const { data: categorias = [] } = useQuery({
     queryKey: ["categorias"],
@@ -18,7 +20,7 @@ export default function NovoLivro() {
   });
 
   const criar = useMutation({
-    mutationFn: () => salvar("Livro", { titulo, autor, categoria, link }),
+    mutationFn: () => salvar("Livro", { titulo, autor, categoria, link, capa, descricao }),
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: ["livros"] });
       router.push("/livros");
@@ -42,6 +44,8 @@ export default function NovoLivro() {
         ))}
       </select>
       <input placeholder="Link para ler" value={link} onChange={(e) => setLink(e.target.value)} required />
+      <input placeholder="URL da foto da capa" value={capa} onChange={(e) => setCapa(e.target.value)} />
+      <textarea placeholder="Descrição" rows={4} value={descricao} onChange={(e) => setDescricao(e.target.value)} />
       <button>Salvar</button>
     </form>
   );

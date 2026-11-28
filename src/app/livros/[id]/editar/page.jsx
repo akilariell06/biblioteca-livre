@@ -12,6 +12,8 @@ export default function EditarLivro() {
   const [autor, setAutor] = useState("");
   const [categoria, setCategoria] = useState("");
   const [link, setLink] = useState("");
+  const [capa, setCapa] = useState("");
+  const [descricao, setDescricao] = useState("");
 
   const { data: livro } = useQuery({
     queryKey: ["livro", id],
@@ -29,11 +31,13 @@ export default function EditarLivro() {
       setAutor(livro.autor);
       setCategoria(livro.categoria);
       setLink(livro.link);
+      setCapa(livro.capa || "");
+      setDescricao(livro.descricao || "");
     }
   }, [livro]);
 
   const atualizar = useMutation({
-    mutationFn: () => salvar("Livro", { id, titulo, autor, categoria, link }),
+    mutationFn: () => salvar("Livro", { id, titulo, autor, categoria, link, capa, descricao }),
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: ["livros"] });
       router.push("/livros");
@@ -57,6 +61,8 @@ export default function EditarLivro() {
         ))}
       </select>
       <input value={link} onChange={(e) => setLink(e.target.value)} required />
+      <input placeholder="URL da foto da capa" value={capa} onChange={(e) => setCapa(e.target.value)} />
+      <textarea placeholder="Descrição" rows={4} value={descricao} onChange={(e) => setDescricao(e.target.value)} />
       <button>Salvar</button>
     </form>
   );

@@ -1,0 +1,908 @@
+{
+ "results": [
+  {
+   "titulo": "Orgulho e Preconceito",
+   "autor": "Jane Austen",
+   "categoria": "Romance",
+   "link": "https://www.gutenberg.org/ebooks/1342",
+   "capa": "https://www.gutenberg.org/cache/epub/1342/pg1342.cover.medium.jpg",
+   "descricao": "Elizabeth Bennet e o orgulhoso Sr. Darcy num romance sobre amor e classe social."
+  },
+  {
+   "titulo": "Emma",
+   "autor": "Jane Austen",
+   "categoria": "Romance",
+   "link": "https://www.gutenberg.org/ebooks/158",
+   "capa": "https://www.gutenberg.org/cache/epub/158/pg158.cover.medium.jpg",
+   "descricao": "Uma jovem casamenteira se mete na vida dos amigos e aprende com os próprios erros."
+  },
+  {
+   "titulo": "Razão e Sensibilidade",
+   "autor": "Jane Austen",
+   "categoria": "Romance",
+   "link": "https://www.gutenberg.org/ebooks/161",
+   "capa": "https://www.gutenberg.org/cache/epub/161/pg161.cover.medium.jpg",
+   "descricao": "Duas irmãs de temperamentos opostos enfrentam o amor e a perda da fortuna."
+  },
+  {
+   "titulo": "Jane Eyre",
+   "autor": "Charlotte Brontë",
+   "categoria": "Romance",
+   "link": "https://www.gutenberg.org/ebooks/1260",
+   "capa": "https://www.gutenberg.org/cache/epub/1260/pg1260.cover.medium.jpg",
+   "descricao": "Órfã e governanta, Jane luta por independência e se apaixona pelo misterioso Rochester."
+  },
+  {
+   "titulo": "O Morro dos Ventos Uivantes",
+   "autor": "Emily Brontë",
+   "categoria": "Romance",
+   "link": "https://www.gutenberg.org/ebooks/768",
+   "capa": "https://www.gutenberg.org/cache/epub/768/pg768.cover.medium.jpg",
+   "descricao": "A paixão destrutiva entre Heathcliff e Catherine nas charnecas da Inglaterra."
+  },
+  {
+   "titulo": "Mulherzinhas",
+   "autor": "Louisa May Alcott",
+   "categoria": "Romance",
+   "link": "https://www.gutenberg.org/ebooks/514",
+   "capa": "https://www.gutenberg.org/cache/epub/514/pg514.cover.medium.jpg",
+   "descricao": "A vida das quatro irmãs March durante a Guerra Civil americana."
+  },
+  {
+   "titulo": "Um Conto de Duas Cidades",
+   "autor": "Charles Dickens",
+   "categoria": "Romance",
+   "link": "https://www.gutenberg.org/ebooks/98",
+   "capa": "https://www.gutenberg.org/cache/epub/98/pg98.cover.medium.jpg",
+   "descricao": "Londres e Paris durante a Revolução Francesa, entre sacrifício e redenção."
+  },
+  {
+   "titulo": "Grandes Esperanças",
+   "autor": "Charles Dickens",
+   "categoria": "Romance",
+   "link": "https://www.gutenberg.org/ebooks/1400",
+   "capa": "https://www.gutenberg.org/cache/epub/1400/pg1400.cover.medium.jpg",
+   "descricao": "O órfão Pip sobe na vida graças a um benfeitor misterioso."
+  },
+  {
+   "titulo": "Madame Bovary",
+   "autor": "Gustave Flaubert",
+   "categoria": "Romance",
+   "link": "https://www.gutenberg.org/ebooks/2413",
+   "capa": "https://www.gutenberg.org/cache/epub/2413/pg2413.cover.medium.jpg",
+   "descricao": "Emma Bovary busca a paixão que o casamento provinciano não lhe dá."
+  },
+  {
+   "titulo": "Anna Kariênina",
+   "autor": "Liev Tolstói",
+   "categoria": "Romance",
+   "link": "https://www.gutenberg.org/ebooks/1399",
+   "capa": "https://www.gutenberg.org/cache/epub/1399/pg1399.cover.medium.jpg",
+   "descricao": "Um caso proibido na alta sociedade russa e suas trágicas consequências."
+  },
+  {
+   "titulo": "Guerra e Paz",
+   "autor": "Liev Tolstói",
+   "categoria": "Romance",
+   "link": "https://www.gutenberg.org/ebooks/2600",
+   "capa": "https://www.gutenberg.org/cache/epub/2600/pg2600.cover.medium.jpg",
+   "descricao": "Famílias russas atravessam as guerras napoleônicas em um grande painel histórico."
+  },
+  {
+   "titulo": "Crime e Castigo",
+   "autor": "Fiódor Dostoiévski",
+   "categoria": "Clássicos",
+   "link": "https://www.gutenberg.org/ebooks/2554",
+   "capa": "https://www.gutenberg.org/cache/epub/2554/pg2554.cover.medium.jpg",
+   "descricao": "Um estudante comete um assassinato e é consumido pela culpa."
+  },
+  {
+   "titulo": "Os Irmãos Karamázov",
+   "autor": "Fiódor Dostoiévski",
+   "categoria": "Clássicos",
+   "link": "https://www.gutenberg.org/ebooks/28054",
+   "capa": "https://www.gutenberg.org/cache/epub/28054/pg28054.cover.medium.jpg",
+   "descricao": "Três irmãos, um pai odiado e as grandes questões sobre fé e moral."
+  },
+  {
+   "titulo": "O Idiota",
+   "autor": "Fiódor Dostoiévski",
+   "categoria": "Clássicos",
+   "link": "https://www.gutenberg.org/ebooks/2638",
+   "capa": "https://www.gutenberg.org/cache/epub/2638/pg2638.cover.medium.jpg",
+   "descricao": "O príncipe Míchkin, bondoso e ingênuo, atravessa a sociedade de São Petersburgo."
+  },
+  {
+   "titulo": "Memórias do Subsolo",
+   "autor": "Fiódor Dostoiévski",
+   "categoria": "Clássicos",
+   "link": "https://www.gutenberg.org/ebooks/600",
+   "capa": "https://www.gutenberg.org/cache/epub/600/pg600.cover.medium.jpg",
+   "descricao": "O monólogo amargo e lúcido de um homem isolado da sociedade."
+  },
+  {
+   "titulo": "Almas Mortas",
+   "autor": "Nikolai Gógol",
+   "categoria": "Clássicos",
+   "link": "https://www.gutenberg.org/ebooks/1081",
+   "capa": "https://www.gutenberg.org/cache/epub/1081/pg1081.cover.medium.jpg",
+   "descricao": "Um golpista compra camponeses mortos em uma sátira da Rússia czarista."
+  },
+  {
+   "titulo": "Pais e Filhos",
+   "autor": "Ivan Turguêniev",
+   "categoria": "Clássicos",
+   "link": "https://www.gutenberg.org/ebooks/30723",
+   "capa": "https://www.gutenberg.org/cache/epub/30723/pg30723.cover.medium.jpg",
+   "descricao": "O choque entre gerações e o niilismo na Rússia do século 19."
+  },
+  {
+   "titulo": "Os Miseráveis",
+   "autor": "Victor Hugo",
+   "categoria": "Clássicos",
+   "link": "https://www.gutenberg.org/ebooks/135",
+   "capa": "https://www.gutenberg.org/cache/epub/135/pg135.cover.medium.jpg",
+   "descricao": "Jean Valjean tenta recomeçar a vida em meio à injustiça na França."
+  },
+  {
+   "titulo": "O Conde de Monte Cristo",
+   "autor": "Alexandre Dumas",
+   "categoria": "Aventura",
+   "link": "https://www.gutenberg.org/ebooks/1184",
+   "capa": "https://www.gutenberg.org/cache/epub/1184/pg1184.cover.medium.jpg",
+   "descricao": "Preso injustamente, Edmond Dantès planeja uma vingança elaborada."
+  },
+  {
+   "titulo": "Os Três Mosqueteiros",
+   "autor": "Alexandre Dumas",
+   "categoria": "Aventura",
+   "link": "https://www.gutenberg.org/ebooks/1257",
+   "capa": "https://www.gutenberg.org/cache/epub/1257/pg1257.cover.medium.jpg",
+   "descricao": "D'Artagnan se une a três mosqueteiros em intrigas na corte francesa."
+  },
+  {
+   "titulo": "O Pai Goriot",
+   "autor": "Honoré de Balzac",
+   "categoria": "Clássicos",
+   "link": "https://www.gutenberg.org/ebooks/1237",
+   "capa": "https://www.gutenberg.org/cache/epub/1237/pg1237.cover.medium.jpg",
+   "descricao": "Um pai se sacrifica pelas filhas ingratas na Paris do século 19."
+  },
+  {
+   "titulo": "Germinal",
+   "autor": "Émile Zola",
+   "categoria": "Clássicos",
+   "link": "https://www.gutenberg.org/ebooks/5711",
+   "capa": "https://www.gutenberg.org/cache/epub/5711/pg5711.cover.medium.jpg",
+   "descricao": "Uma greve de mineiros retrata a dureza do trabalho na França industrial."
+  },
+  {
+   "titulo": "A Letra Escarlate",
+   "autor": "Nathaniel Hawthorne",
+   "categoria": "Clássicos",
+   "link": "https://www.gutenberg.org/ebooks/25344",
+   "capa": "https://www.gutenberg.org/cache/epub/25344/pg25344.cover.medium.jpg",
+   "descricao": "Hester Prynne é marcada publicamente por um pecado na Nova Inglaterra puritana."
+  },
+  {
+   "titulo": "O Despertar",
+   "autor": "Kate Chopin",
+   "categoria": "Romance",
+   "link": "https://www.gutenberg.org/ebooks/160",
+   "capa": "https://www.gutenberg.org/cache/epub/160/pg160.cover.medium.jpg",
+   "descricao": "Uma mulher casada busca liberdade e identidade no fim do século 19."
+  },
+  {
+   "titulo": "Dom Quixote",
+   "autor": "Miguel de Cervantes",
+   "categoria": "Aventura",
+   "link": "https://www.gutenberg.org/ebooks/996",
+   "capa": "https://www.gutenberg.org/cache/epub/996/pg996.cover.medium.jpg",
+   "descricao": "Um fidalgo que enlouqueceu com livros de cavalaria parte em busca de aventuras."
+  },
+  {
+   "titulo": "Dom Casmurro",
+   "autor": "Machado de Assis",
+   "categoria": "Romance",
+   "link": "https://www.gutenberg.org/ebooks/55752",
+   "capa": "https://www.gutenberg.org/cache/epub/55752/pg55752.cover.medium.jpg",
+   "descricao": "Bentinho narra seu amor por Capitu e a dúvida que marcou sua vida."
+  },
+  {
+   "titulo": "Memórias Póstumas de Brás Cubas",
+   "autor": "Machado de Assis",
+   "categoria": "Romance",
+   "link": "https://www.gutenberg.org/ebooks/54829",
+   "capa": "https://www.gutenberg.org/cache/epub/54829/pg54829.cover.medium.jpg",
+   "descricao": "Um defunto autor conta sua vida com ironia e humor sombrio."
+  },
+  {
+   "titulo": "Quincas Borba",
+   "autor": "Machado de Assis",
+   "categoria": "Romance",
+   "link": "https://www.gutenberg.org/ebooks/55682",
+   "capa": "https://www.gutenberg.org/cache/epub/55682/pg55682.cover.medium.jpg",
+   "descricao": "Rubião herda uma fortuna e uma filosofia que o leva à ruína."
+  },
+  {
+   "titulo": "Ulisses",
+   "autor": "James Joyce",
+   "categoria": "Clássicos",
+   "link": "https://www.gutenberg.org/ebooks/4300",
+   "capa": "https://www.gutenberg.org/cache/epub/4300/pg4300.cover.medium.jpg",
+   "descricao": "Um único dia em Dublin, em um dos romances mais ousados da literatura."
+  },
+  {
+   "titulo": "Dublinenses",
+   "autor": "James Joyce",
+   "categoria": "Clássicos",
+   "link": "https://www.gutenberg.org/ebooks/2814",
+   "capa": "https://www.gutenberg.org/cache/epub/2814/pg2814.cover.medium.jpg",
+   "descricao": "Quinze contos sobre a vida cotidiana na Dublin do início do século 20."
+  },
+  {
+   "titulo": "Retrato do Artista Quando Jovem",
+   "autor": "James Joyce",
+   "categoria": "Clássicos",
+   "link": "https://www.gutenberg.org/ebooks/4217",
+   "capa": "https://www.gutenberg.org/cache/epub/4217/pg4217.cover.medium.jpg",
+   "descricao": "A formação de Stephen Dedalus, entre religião, família e arte."
+  },
+  {
+   "titulo": "A Metamorfose",
+   "autor": "Franz Kafka",
+   "categoria": "Clássicos",
+   "link": "https://www.gutenberg.org/ebooks/5200",
+   "capa": "https://www.gutenberg.org/cache/epub/5200/pg5200.cover.medium.jpg",
+   "descricao": "Gregor Samsa acorda transformado em um inseto gigante."
+  },
+  {
+   "titulo": "O Processo",
+   "autor": "Franz Kafka",
+   "categoria": "Clássicos",
+   "link": "https://www.gutenberg.org/ebooks/7849",
+   "capa": "https://www.gutenberg.org/cache/epub/7849/pg7849.cover.medium.jpg",
+   "descricao": "Josef K. é preso e julgado sem nunca saber qual é a acusação."
+  },
+  {
+   "titulo": "Coração das Trevas",
+   "autor": "Joseph Conrad",
+   "categoria": "Aventura",
+   "link": "https://www.gutenberg.org/ebooks/219",
+   "capa": "https://www.gutenberg.org/cache/epub/219/pg219.cover.medium.jpg",
+   "descricao": "Uma viagem rio acima no Congo revela a escuridão do colonialismo."
+  },
+  {
+   "titulo": "Lord Jim",
+   "autor": "Joseph Conrad",
+   "categoria": "Aventura",
+   "link": "https://www.gutenberg.org/ebooks/5658",
+   "capa": "https://www.gutenberg.org/cache/epub/5658/pg5658.cover.medium.jpg",
+   "descricao": "Um marinheiro tenta se redimir de um ato de covardia."
+  },
+  {
+   "titulo": "A Ilha do Tesouro",
+   "autor": "Robert Louis Stevenson",
+   "categoria": "Aventura",
+   "link": "https://www.gutenberg.org/ebooks/120",
+   "capa": "https://www.gutenberg.org/cache/epub/120/pg120.cover.medium.jpg",
+   "descricao": "O jovem Jim Hawkins parte atrás de um tesouro pirata."
+  },
+  {
+   "titulo": "Moby Dick",
+   "autor": "Herman Melville",
+   "categoria": "Aventura",
+   "link": "https://www.gutenberg.org/ebooks/2701",
+   "capa": "https://www.gutenberg.org/cache/epub/2701/pg2701.cover.medium.jpg",
+   "descricao": "O capitão Ahab persegue obsessivamente uma baleia branca."
+  },
+  {
+   "titulo": "As Aventuras de Tom Sawyer",
+   "autor": "Mark Twain",
+   "categoria": "Aventura",
+   "link": "https://www.gutenberg.org/ebooks/74",
+   "capa": "https://www.gutenberg.org/cache/epub/74/pg74.cover.medium.jpg",
+   "descricao": "As travessuras de um menino às margens do rio Mississippi."
+  },
+  {
+   "titulo": "As Aventuras de Huckleberry Finn",
+   "autor": "Mark Twain",
+   "categoria": "Aventura",
+   "link": "https://www.gutenberg.org/ebooks/76",
+   "capa": "https://www.gutenberg.org/cache/epub/76/pg76.cover.medium.jpg",
+   "descricao": "Huck e Jim descem o Mississippi em busca de liberdade."
+  },
+  {
+   "titulo": "O Chamado Selvagem",
+   "autor": "Jack London",
+   "categoria": "Aventura",
+   "link": "https://www.gutenberg.org/ebooks/215",
+   "capa": "https://www.gutenberg.org/cache/epub/215/pg215.cover.medium.jpg",
+   "descricao": "Um cão doméstico se adapta à vida selvagem no Alasca."
+  },
+  {
+   "titulo": "Caninos Brancos",
+   "autor": "Jack London",
+   "categoria": "Aventura",
+   "link": "https://www.gutenberg.org/ebooks/910",
+   "capa": "https://www.gutenberg.org/cache/epub/910/pg910.cover.medium.jpg",
+   "descricao": "A história de um filhote de lobo que aprende a conviver com humanos."
+  },
+  {
+   "titulo": "Robinson Crusoé",
+   "autor": "Daniel Defoe",
+   "categoria": "Aventura",
+   "link": "https://www.gutenberg.org/ebooks/521",
+   "capa": "https://www.gutenberg.org/cache/epub/521/pg521.cover.medium.jpg",
+   "descricao": "Um náufrago sobrevive durante anos em uma ilha deserta."
+  },
+  {
+   "titulo": "As Viagens de Gulliver",
+   "autor": "Jonathan Swift",
+   "categoria": "Aventura",
+   "link": "https://www.gutenberg.org/ebooks/829",
+   "capa": "https://www.gutenberg.org/cache/epub/829/pg829.cover.medium.jpg",
+   "descricao": "Gulliver visita terras fantásticas em uma sátira da sociedade."
+  },
+  {
+   "titulo": "O Livro da Selva",
+   "autor": "Rudyard Kipling",
+   "categoria": "Infantil",
+   "link": "https://www.gutenberg.org/ebooks/236",
+   "capa": "https://www.gutenberg.org/cache/epub/236/pg236.cover.medium.jpg",
+   "descricao": "Mogli cresce na selva criado por lobos, com Baloo e Bagheera."
+  },
+  {
+   "titulo": "Kim",
+   "autor": "Rudyard Kipling",
+   "categoria": "Aventura",
+   "link": "https://www.gutenberg.org/ebooks/2226",
+   "capa": "https://www.gutenberg.org/cache/epub/2226/pg2226.cover.medium.jpg",
+   "descricao": "Um órfão vira espião na Índia colonial."
+  },
+  {
+   "titulo": "A Volta ao Mundo em 80 Dias",
+   "autor": "Júlio Verne",
+   "categoria": "Aventura",
+   "link": "https://www.gutenberg.org/ebooks/103",
+   "capa": "https://www.gutenberg.org/cache/epub/103/pg103.cover.medium.jpg",
+   "descricao": "Phileas Fogg aposta que consegue dar a volta ao mundo em 80 dias."
+  },
+  {
+   "titulo": "Vinte Mil Léguas Submarinas",
+   "autor": "Júlio Verne",
+   "categoria": "Ficção científica",
+   "link": "https://www.gutenberg.org/ebooks/164",
+   "capa": "https://www.gutenberg.org/cache/epub/164/pg164.cover.medium.jpg",
+   "descricao": "A viagem do capitão Nemo a bordo do submarino Náutilo."
+  },
+  {
+   "titulo": "O Mundo Perdido",
+   "autor": "Arthur Conan Doyle",
+   "categoria": "Aventura",
+   "link": "https://www.gutenberg.org/ebooks/139",
+   "capa": "https://www.gutenberg.org/cache/epub/139/pg139.cover.medium.jpg",
+   "descricao": "Exploradores encontram dinossauros em um planalto isolado na Amazônia."
+  },
+  {
+   "titulo": "Alice no País das Maravilhas",
+   "autor": "Lewis Carroll",
+   "categoria": "Infantil",
+   "link": "https://www.gutenberg.org/ebooks/11",
+   "capa": "https://www.gutenberg.org/cache/epub/11/pg11.cover.medium.jpg",
+   "descricao": "Alice cai em uma toca de coelho e chega a um mundo absurdo."
+  },
+  {
+   "titulo": "Alice Através do Espelho",
+   "autor": "Lewis Carroll",
+   "categoria": "Infantil",
+   "link": "https://www.gutenberg.org/ebooks/12",
+   "capa": "https://www.gutenberg.org/cache/epub/12/pg12.cover.medium.jpg",
+   "descricao": "Alice atravessa o espelho e entra em um mundo de xadrez."
+  },
+  {
+   "titulo": "O Mágico de Oz",
+   "autor": "L. Frank Baum",
+   "categoria": "Infantil",
+   "link": "https://www.gutenberg.org/ebooks/55",
+   "capa": "https://www.gutenberg.org/cache/epub/55/pg55.cover.medium.jpg",
+   "descricao": "Dorothy segue a estrada de tijolos amarelos em busca do Mágico."
+  },
+  {
+   "titulo": "Peter Pan",
+   "autor": "J. M. Barrie",
+   "categoria": "Infantil",
+   "link": "https://www.gutenberg.org/ebooks/16",
+   "capa": "https://www.gutenberg.org/cache/epub/16/pg16.cover.medium.jpg",
+   "descricao": "O menino que não queria crescer leva as crianças à Terra do Nunca."
+  },
+  {
+   "titulo": "O Vento nos Salgueiros",
+   "autor": "Kenneth Grahame",
+   "categoria": "Infantil",
+   "link": "https://www.gutenberg.org/ebooks/289",
+   "capa": "https://www.gutenberg.org/cache/epub/289/pg289.cover.medium.jpg",
+   "descricao": "As aventuras de Sapo, Toupeira, Rato e Texugo à beira do rio."
+  },
+  {
+   "titulo": "Anne de Green Gables",
+   "autor": "L. M. Montgomery",
+   "categoria": "Infantil",
+   "link": "https://www.gutenberg.org/ebooks/45",
+   "capa": "https://www.gutenberg.org/cache/epub/45/pg45.cover.medium.jpg",
+   "descricao": "Uma órfã de imaginação fértil muda a vida de uma fazenda canadense."
+  },
+  {
+   "titulo": "O Jardim Secreto",
+   "autor": "Frances Hodgson Burnett",
+   "categoria": "Infantil",
+   "link": "https://www.gutenberg.org/ebooks/113",
+   "capa": "https://www.gutenberg.org/cache/epub/113/pg113.cover.medium.jpg",
+   "descricao": "Uma menina descobre um jardim trancado e transforma quem vive ao redor."
+  },
+  {
+   "titulo": "Beleza Negra",
+   "autor": "Anna Sewell",
+   "categoria": "Infantil",
+   "link": "https://www.gutenberg.org/ebooks/271",
+   "capa": "https://www.gutenberg.org/cache/epub/271/pg271.cover.medium.jpg",
+   "descricao": "Um cavalo conta sua vida e denuncia os maus-tratos aos animais."
+  },
+  {
+   "titulo": "A Máquina do Tempo",
+   "autor": "H. G. Wells",
+   "categoria": "Ficção científica",
+   "link": "https://www.gutenberg.org/ebooks/35",
+   "capa": "https://www.gutenberg.org/cache/epub/35/pg35.cover.medium.jpg",
+   "descricao": "Um inventor viaja ao futuro e encontra a humanidade dividida."
+  },
+  {
+   "titulo": "A Guerra dos Mundos",
+   "autor": "H. G. Wells",
+   "categoria": "Ficção científica",
+   "link": "https://www.gutenberg.org/ebooks/36",
+   "capa": "https://www.gutenberg.org/cache/epub/36/pg36.cover.medium.jpg",
+   "descricao": "Marcianos invadem a Inglaterra em um clássico da ficção científica."
+  },
+  {
+   "titulo": "A Ilha do Doutor Moreau",
+   "autor": "H. G. Wells",
+   "categoria": "Ficção científica",
+   "link": "https://www.gutenberg.org/ebooks/159",
+   "capa": "https://www.gutenberg.org/cache/epub/159/pg159.cover.medium.jpg",
+   "descricao": "Um náufrago descobre os experimentos de um cientista em uma ilha."
+  },
+  {
+   "titulo": "Frankenstein",
+   "autor": "Mary Shelley",
+   "categoria": "Terror e mistério",
+   "link": "https://www.gutenberg.org/ebooks/84",
+   "capa": "https://www.gutenberg.org/cache/epub/84/pg84.cover.medium.jpg",
+   "descricao": "Um cientista cria vida e se arrepende da criatura que ergueu."
+  },
+  {
+   "titulo": "Drácula",
+   "autor": "Bram Stoker",
+   "categoria": "Terror e mistério",
+   "link": "https://www.gutenberg.org/ebooks/345",
+   "capa": "https://www.gutenberg.org/cache/epub/345/pg345.cover.medium.jpg",
+   "descricao": "O conde Drácula chega à Inglaterra e é perseguido por um grupo de caçadores."
+  },
+  {
+   "titulo": "O Médico e o Monstro",
+   "autor": "Robert Louis Stevenson",
+   "categoria": "Terror e mistério",
+   "link": "https://www.gutenberg.org/ebooks/43",
+   "capa": "https://www.gutenberg.org/cache/epub/43/pg43.cover.medium.jpg",
+   "descricao": "Dr. Jekyll cria uma poção que libera seu lado sombrio, Mr. Hyde."
+  },
+  {
+   "titulo": "O Retrato de Dorian Gray",
+   "autor": "Oscar Wilde",
+   "categoria": "Terror e mistério",
+   "link": "https://www.gutenberg.org/ebooks/174",
+   "capa": "https://www.gutenberg.org/cache/epub/174/pg174.cover.medium.jpg",
+   "descricao": "Um jovem permanece belo enquanto seu retrato carrega os pecados."
+  },
+  {
+   "titulo": "O Papel de Parede Amarelo",
+   "autor": "Charlotte Perkins Gilman",
+   "categoria": "Terror e mistério",
+   "link": "https://www.gutenberg.org/ebooks/1952",
+   "capa": "https://www.gutenberg.org/cache/epub/1952/pg1952.cover.medium.jpg",
+   "descricao": "Uma mulher em repouso forçado enlouquece diante do papel de parede."
+  },
+  {
+   "titulo": "As Aventuras de Sherlock Holmes",
+   "autor": "Arthur Conan Doyle",
+   "categoria": "Terror e mistério",
+   "link": "https://www.gutenberg.org/ebooks/1661",
+   "capa": "https://www.gutenberg.org/cache/epub/1661/pg1661.cover.medium.jpg",
+   "descricao": "Doze casos do detetive mais famoso da literatura."
+  },
+  {
+   "titulo": "Um Estudo em Vermelho",
+   "autor": "Arthur Conan Doyle",
+   "categoria": "Terror e mistério",
+   "link": "https://www.gutenberg.org/ebooks/244",
+   "capa": "https://www.gutenberg.org/cache/epub/244/pg244.cover.medium.jpg",
+   "descricao": "A primeira aventura de Sherlock Holmes e Dr. Watson."
+  },
+  {
+   "titulo": "O Signo dos Quatro",
+   "autor": "Arthur Conan Doyle",
+   "categoria": "Terror e mistério",
+   "link": "https://www.gutenberg.org/ebooks/2097",
+   "capa": "https://www.gutenberg.org/cache/epub/2097/pg2097.cover.medium.jpg",
+   "descricao": "Holmes investiga um tesouro roubado e um enigma na Índia."
+  },
+  {
+   "titulo": "O Cão dos Baskervilles",
+   "autor": "Arthur Conan Doyle",
+   "categoria": "Terror e mistério",
+   "link": "https://www.gutenberg.org/ebooks/2852",
+   "capa": "https://www.gutenberg.org/cache/epub/2852/pg2852.cover.medium.jpg",
+   "descricao": "Holmes investiga a lenda de um cão fantasma nos pântanos."
+  },
+  {
+   "titulo": "Romeu e Julieta",
+   "autor": "William Shakespeare",
+   "categoria": "Teatro e poesia",
+   "link": "https://www.gutenberg.org/ebooks/1513",
+   "capa": "https://www.gutenberg.org/cache/epub/1513/pg1513.cover.medium.jpg",
+   "descricao": "O amor de dois jovens de famílias rivais em Verona."
+  },
+  {
+   "titulo": "Hamlet",
+   "autor": "William Shakespeare",
+   "categoria": "Teatro e poesia",
+   "link": "https://www.gutenberg.org/ebooks/1524",
+   "capa": "https://www.gutenberg.org/cache/epub/1524/pg1524.cover.medium.jpg",
+   "descricao": "O príncipe da Dinamarca busca vingar a morte do pai."
+  },
+  {
+   "titulo": "Macbeth",
+   "autor": "William Shakespeare",
+   "categoria": "Teatro e poesia",
+   "link": "https://www.gutenberg.org/ebooks/1533",
+   "capa": "https://www.gutenberg.org/cache/epub/1533/pg1533.cover.medium.jpg",
+   "descricao": "Uma profecia leva Macbeth ao assassinato e à ambição sem limite."
+  },
+  {
+   "titulo": "Otelo",
+   "autor": "William Shakespeare",
+   "categoria": "Teatro e poesia",
+   "link": "https://www.gutenberg.org/ebooks/1531",
+   "capa": "https://www.gutenberg.org/cache/epub/1531/pg1531.cover.medium.jpg",
+   "descricao": "O ciúme manipulado por Iago destrói o general Otelo."
+  },
+  {
+   "titulo": "Sonho de uma Noite de Verão",
+   "autor": "William Shakespeare",
+   "categoria": "Teatro e poesia",
+   "link": "https://www.gutenberg.org/ebooks/1514",
+   "capa": "https://www.gutenberg.org/cache/epub/1514/pg1514.cover.medium.jpg",
+   "descricao": "Casais e fadas se confundem em uma floresta encantada."
+  },
+  {
+   "titulo": "Rei Lear",
+   "autor": "William Shakespeare",
+   "categoria": "Teatro e poesia",
+   "link": "https://www.gutenberg.org/ebooks/1532",
+   "capa": "https://www.gutenberg.org/cache/epub/1532/pg1532.cover.medium.jpg",
+   "descricao": "Um rei divide o reino entre as filhas e paga caro pela decisão."
+  },
+  {
+   "titulo": "A Tempestade",
+   "autor": "William Shakespeare",
+   "categoria": "Teatro e poesia",
+   "link": "https://www.gutenberg.org/ebooks/23042",
+   "capa": "https://www.gutenberg.org/cache/epub/23042/pg23042.cover.medium.jpg",
+   "descricao": "O mago Próspero usa a magia para acertar contas com os inimigos."
+  },
+  {
+   "titulo": "Muito Barulho por Nada",
+   "autor": "William Shakespeare",
+   "categoria": "Teatro e poesia",
+   "link": "https://www.gutenberg.org/ebooks/1519",
+   "capa": "https://www.gutenberg.org/cache/epub/1519/pg1519.cover.medium.jpg",
+   "descricao": "Comédia de amores, enganos e rivalidade entre Beatriz e Benedito."
+  },
+  {
+   "titulo": "A Importância de Ser Prudente",
+   "autor": "Oscar Wilde",
+   "categoria": "Teatro e poesia",
+   "link": "https://www.gutenberg.org/ebooks/844",
+   "capa": "https://www.gutenberg.org/cache/epub/844/pg844.cover.medium.jpg",
+   "descricao": "Comédia de identidades trocadas na alta sociedade inglesa."
+  },
+  {
+   "titulo": "Casa de Bonecas",
+   "autor": "Henrik Ibsen",
+   "categoria": "Teatro e poesia",
+   "link": "https://www.gutenberg.org/ebooks/2542",
+   "capa": "https://www.gutenberg.org/cache/epub/2542/pg2542.cover.medium.jpg",
+   "descricao": "Nora decide deixar o casamento e a vida que lhe foi imposta."
+  },
+  {
+   "titulo": "Odisseia",
+   "autor": "Homero",
+   "categoria": "Teatro e poesia",
+   "link": "https://www.gutenberg.org/ebooks/1727",
+   "capa": "https://www.gutenberg.org/cache/epub/1727/pg1727.cover.medium.jpg",
+   "descricao": "A longa volta de Ulisses para casa depois da Guerra de Troia."
+  },
+  {
+   "titulo": "Ilíada",
+   "autor": "Homero",
+   "categoria": "Teatro e poesia",
+   "link": "https://www.gutenberg.org/ebooks/6130",
+   "capa": "https://www.gutenberg.org/cache/epub/6130/pg6130.cover.medium.jpg",
+   "descricao": "A ira de Aquiles durante a Guerra de Troia."
+  },
+  {
+   "titulo": "Paraíso Perdido",
+   "autor": "John Milton",
+   "categoria": "Teatro e poesia",
+   "link": "https://www.gutenberg.org/ebooks/26",
+   "capa": "https://www.gutenberg.org/cache/epub/26/pg26.cover.medium.jpg",
+   "descricao": "Poema épico sobre a queda de Satanás e a expulsão de Adão e Eva."
+  },
+  {
+   "titulo": "Folhas de Relva",
+   "autor": "Walt Whitman",
+   "categoria": "Teatro e poesia",
+   "link": "https://www.gutenberg.org/ebooks/1322",
+   "capa": "https://www.gutenberg.org/cache/epub/1322/pg1322.cover.medium.jpg",
+   "descricao": "Coletânea de poemas que celebra a vida, a natureza e a democracia."
+  },
+  {
+   "titulo": "Os Lusíadas",
+   "autor": "Luís de Camões",
+   "categoria": "Teatro e poesia",
+   "link": "https://www.gutenberg.org/ebooks/3333",
+   "capa": "https://www.gutenberg.org/cache/epub/3333/pg3333.cover.medium.jpg",
+   "descricao": "Poema épico sobre a viagem de Vasco da Gama às Índias."
+  },
+  {
+   "titulo": "A República",
+   "autor": "Platão",
+   "categoria": "Filosofia e sociedade",
+   "link": "https://www.gutenberg.org/ebooks/1497",
+   "capa": "https://www.gutenberg.org/cache/epub/1497/pg1497.cover.medium.jpg",
+   "descricao": "Diálogos de Sócrates sobre justiça e a cidade ideal."
+  },
+  {
+   "titulo": "Meditações",
+   "autor": "Marco Aurélio",
+   "categoria": "Filosofia e sociedade",
+   "link": "https://www.gutenberg.org/ebooks/2680",
+   "capa": "https://www.gutenberg.org/cache/epub/2680/pg2680.cover.medium.jpg",
+   "descricao": "Reflexões pessoais de um imperador romano inspiradas no estoicismo."
+  },
+  {
+   "titulo": "O Príncipe",
+   "autor": "Nicolau Maquiavel",
+   "categoria": "Filosofia e sociedade",
+   "link": "https://www.gutenberg.org/ebooks/1232",
+   "capa": "https://www.gutenberg.org/cache/epub/1232/pg1232.cover.medium.jpg",
+   "descricao": "Um tratado sobre como conquistar e manter o poder."
+  },
+  {
+   "titulo": "Leviatã",
+   "autor": "Thomas Hobbes",
+   "categoria": "Filosofia e sociedade",
+   "link": "https://www.gutenberg.org/ebooks/3207",
+   "capa": "https://www.gutenberg.org/cache/epub/3207/pg3207.cover.medium.jpg",
+   "descricao": "Hobbes defende o Estado forte como saída para o caos social."
+  },
+  {
+   "titulo": "A Arte da Guerra",
+   "autor": "Sun Tzu",
+   "categoria": "Filosofia e sociedade",
+   "link": "https://www.gutenberg.org/ebooks/132",
+   "capa": "https://www.gutenberg.org/cache/epub/132/pg132.cover.medium.jpg",
+   "descricao": "Estratégias militares chinesas que influenciam líderes até hoje."
+  },
+  {
+   "titulo": "Assim Falou Zaratustra",
+   "autor": "Friedrich Nietzsche",
+   "categoria": "Filosofia e sociedade",
+   "link": "https://www.gutenberg.org/ebooks/1998",
+   "capa": "https://www.gutenberg.org/cache/epub/1998/pg1998.cover.medium.jpg",
+   "descricao": "Um profeta anuncia a morte de Deus e a chegada do além-homem."
+  },
+  {
+   "titulo": "Além do Bem e do Mal",
+   "autor": "Friedrich Nietzsche",
+   "categoria": "Filosofia e sociedade",
+   "link": "https://www.gutenberg.org/ebooks/4363",
+   "capa": "https://www.gutenberg.org/cache/epub/4363/pg4363.cover.medium.jpg",
+   "descricao": "Nietzsche questiona a moral tradicional e os preconceitos dos filósofos."
+  },
+  {
+   "titulo": "Walden",
+   "autor": "Henry David Thoreau",
+   "categoria": "Filosofia e sociedade",
+   "link": "https://www.gutenberg.org/ebooks/205",
+   "capa": "https://www.gutenberg.org/cache/epub/205/pg205.cover.medium.jpg",
+   "descricao": "Dois anos vividos de forma simples em uma cabana na floresta."
+  },
+  {
+   "titulo": "A Origem das Espécies",
+   "autor": "Charles Darwin",
+   "categoria": "Filosofia e sociedade",
+   "link": "https://www.gutenberg.org/ebooks/1228",
+   "capa": "https://www.gutenberg.org/cache/epub/1228/pg1228.cover.medium.jpg",
+   "descricao": "A obra que apresentou a teoria da evolução por seleção natural."
+  },
+  {
+   "titulo": "A Riqueza das Nações",
+   "autor": "Adam Smith",
+   "categoria": "Filosofia e sociedade",
+   "link": "https://www.gutenberg.org/ebooks/3300",
+   "capa": "https://www.gutenberg.org/cache/epub/3300/pg3300.cover.medium.jpg",
+   "descricao": "Um dos textos fundadores da economia moderna."
+  },
+  {
+   "titulo": "Utopia",
+   "autor": "Thomas More",
+   "categoria": "Filosofia e sociedade",
+   "link": "https://www.gutenberg.org/ebooks/2130",
+   "capa": "https://www.gutenberg.org/cache/epub/2130/pg2130.cover.medium.jpg",
+   "descricao": "A descrição de uma ilha imaginária com uma sociedade ideal."
+  },
+  {
+   "titulo": "Manifesto Comunista",
+   "autor": "Karl Marx e Friedrich Engels",
+   "categoria": "Filosofia e sociedade",
+   "link": "https://www.gutenberg.org/ebooks/61",
+   "capa": "https://www.gutenberg.org/cache/epub/61/pg61.cover.medium.jpg",
+   "descricao": "O panfleto político que apresentou o ideário comunista."
+  },
+  {
+   "titulo": "Senso Comum",
+   "autor": "Thomas Paine",
+   "categoria": "Filosofia e sociedade",
+   "link": "https://www.gutenberg.org/ebooks/147",
+   "capa": "https://www.gutenberg.org/cache/epub/147/pg147.cover.medium.jpg",
+   "descricao": "O panfleto que defendeu a independência das colônias americanas."
+  },
+  {
+   "titulo": "Narrativa da Vida de Frederick Douglass",
+   "autor": "Frederick Douglass",
+   "categoria": "Filosofia e sociedade",
+   "link": "https://www.gutenberg.org/ebooks/23",
+   "capa": "https://www.gutenberg.org/cache/epub/23/pg23.cover.medium.jpg",
+   "descricao": "A autobiografia de um escravizado que se tornou abolicionista."
+  },
+  {
+   "titulo": "Memórias de um Escravo Liberto",
+   "autor": "Booker T. Washington",
+   "categoria": "Filosofia e sociedade",
+   "link": "https://www.gutenberg.org/ebooks/2376",
+   "capa": "https://www.gutenberg.org/cache/epub/2376/pg2376.cover.medium.jpg",
+   "descricao": "A trajetória de Booker T. Washington da escravidão à educação."
+  },
+  {
+   "titulo": "Autobiografia de Benjamin Franklin",
+   "autor": "Benjamin Franklin",
+   "categoria": "Filosofia e sociedade",
+   "link": "https://www.gutenberg.org/ebooks/148",
+   "capa": "https://www.gutenberg.org/cache/epub/148/pg148.cover.medium.jpg",
+   "descricao": "Franklin conta sua vida de impressor, cientista e estadista."
+  },
+  {
+   "titulo": "Cândido",
+   "autor": "Voltaire",
+   "categoria": "Clássicos",
+   "link": "https://www.gutenberg.org/ebooks/19942",
+   "capa": "https://www.gutenberg.org/cache/epub/19942/pg19942.cover.medium.jpg",
+   "descricao": "Um jovem otimista enfrenta desgraças em uma sátira filosófica."
+  },
+  {
+   "titulo": "Papéis Avulsos",
+   "autor": "Machado de Assis",
+   "categoria": "Romance",
+   "link": "https://www.gutenberg.org/ebooks/57001",
+   "capa": "https://www.gutenberg.org/cache/epub/57001/pg57001.cover.medium.jpg",
+   "descricao": "Coletânea de contos e crônicas, com o clássico \"O Alienista\"."
+  },
+  {
+   "titulo": "Memorial de Aires",
+   "autor": "Machado de Assis",
+   "categoria": "Romance",
+   "link": "https://www.gutenberg.org/ebooks/55797",
+   "capa": "https://www.gutenberg.org/cache/epub/55797/pg55797.cover.medium.jpg",
+   "descricao": "O diário de um diplomata aposentado, último romance de Machado de Assis."
+  },
+  {
+   "titulo": "Helena",
+   "autor": "Machado de Assis",
+   "categoria": "Romance",
+   "link": "https://www.gutenberg.org/ebooks/67162",
+   "capa": "https://www.gutenberg.org/cache/epub/67162/pg67162.cover.medium.jpg",
+   "descricao": "Com a morte do conselheiro Vale, o testamento revela uma filha desconhecida."
+  },
+  {
+   "titulo": "Histórias sem Data",
+   "autor": "Machado de Assis",
+   "categoria": "Romance",
+   "link": "https://www.gutenberg.org/ebooks/33056",
+   "capa": "https://www.gutenberg.org/cache/epub/33056/pg33056.cover.medium.jpg",
+   "descricao": "Contos de 1884 sobre as contradições eternas da natureza humana."
+  },
+  {
+   "titulo": "Esaú e Jacó",
+   "autor": "Machado de Assis",
+   "categoria": "Romance",
+   "link": "https://www.gutenberg.org/ebooks/56737",
+   "capa": "https://www.gutenberg.org/cache/epub/56737/pg56737.cover.medium.jpg",
+   "descricao": "Dois irmãos gêmeos rivais crescem divididos pela política e por Flora."
+  },
+  {
+   "titulo": "Iracema",
+   "autor": "José de Alencar",
+   "categoria": "Romance",
+   "link": "https://www.gutenberg.org/ebooks/67740",
+   "capa": "https://www.gutenberg.org/cache/epub/67740/pg67740.cover.medium.jpg",
+   "descricao": "O amor proibido entre a indígena Iracema e o colonizador Martim."
+  },
+  {
+   "titulo": "O Guarani (Volume 1)",
+   "autor": "José de Alencar",
+   "categoria": "Romance",
+   "link": "https://www.gutenberg.org/ebooks/67724",
+   "capa": "https://www.gutenberg.org/cache/epub/67724/pg67724.cover.medium.jpg",
+   "descricao": "Peri, um indígena, protege Ceci e sua família no Brasil colonial."
+  },
+  {
+   "titulo": "O Guarani (Volume 2)",
+   "autor": "José de Alencar",
+   "categoria": "Romance",
+   "link": "https://www.gutenberg.org/ebooks/67725",
+   "capa": "https://www.gutenberg.org/cache/epub/67725/pg67725.cover.medium.jpg",
+   "descricao": "Segunda parte do romance indianista de José de Alencar."
+  },
+  {
+   "titulo": "O Cortiço",
+   "autor": "Aluísio Azevedo",
+   "categoria": "Romance",
+   "link": "https://www.gutenberg.org/ebooks/69187",
+   "capa": "https://www.gutenberg.org/cache/epub/69187/pg69187.cover.medium.jpg",
+   "descricao": "A vida de um cortiço no Rio de Janeiro, entre ambição e miséria."
+  },
+  {
+   "titulo": "Triste Fim de Policarpo Quaresma",
+   "autor": "Lima Barreto",
+   "categoria": "Romance",
+   "link": "https://www.gutenberg.org/ebooks/67535",
+   "capa": "https://www.gutenberg.org/cache/epub/67535/pg67535.cover.medium.jpg",
+   "descricao": "Um patriota idealista tenta reformar o Brasil e se frustra."
+  },
+  {
+   "titulo": "O Ateneu",
+   "autor": "Raul Pompeia",
+   "categoria": "Romance",
+   "link": "https://www.gutenberg.org/ebooks/68541",
+   "capa": "https://www.gutenberg.org/cache/epub/68541/pg68541.cover.medium.jpg",
+   "descricao": "Sérgio entra em um colégio interno do Rio e conhece suas crueldades."
+  },
+  {
+   "titulo": "A Escrava Isaura",
+   "autor": "Bernardo Guimarães",
+   "categoria": "Romance",
+   "link": "https://www.gutenberg.org/ebooks/74475",
+   "capa": "https://www.gutenberg.org/cache/epub/74475/pg74475.cover.medium.jpg",
+   "descricao": "Isaura, escravizada e culta, luta por liberdade e amor."
+  },
+  {
+   "titulo": "Inocência",
+   "autor": "Visconde de Taunay",
+   "categoria": "Romance",
+   "link": "https://www.gutenberg.org/ebooks/68635",
+   "capa": "https://www.gutenberg.org/cache/epub/68635/pg68635.cover.medium.jpg",
+   "descricao": "Um amor impossível no sertão de Mato Grosso, no século 19."
+  }
+ ]
+}

@@ -9,6 +9,15 @@ export default function LivroCard({ livro }) {
 
   return (
     <div className="card">
+      {livro.capa && (
+        <img
+          src={livro.capa}
+          alt={`Capa de ${livro.titulo}`}
+          className="capa"
+          loading="lazy"
+          onError={(e) => (e.currentTarget.style.display = "none")}
+        />
+      )}
       <h3>{livro.titulo}</h3>
       <p>{livro.autor}</p>
       <p>{livro.categoria}</p>

@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "nome": "Aventura"
+  },
+  {
+   "nome": "Clássicos"
+  },
+  {
+   "nome": "Ficção científica"
+  },
+  {
+   "nome": "Filosofia e sociedade"
+  },
+  {
+   "nome": "Infantil"
+  },
+  {
+   "nome": "Romance"
+  },
+  {
+   "nome": "Teatro e poesia"
+  },
+  {
+   "nome": "Terror e mistério"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "results": [
+  {
+   "nome": "Clássicos brasileiros",
+   "descricao": "Os grandes nomes da literatura do Brasil."
+  },
+  {
+   "nome": "Para os pequenos",
+   "descricao": "Histórias infantis que atravessam gerações."
+  },
+  {
+   "nome": "Mistério e terror",
+   "descricao": "Detetives, monstros e noites sem dormir."
+  }
+ ]
+}

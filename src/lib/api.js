@@ -2,7 +2,7 @@ import Parse from "./parse";
 
 // Busca todos os registros de uma classe do Back4App
 export async function listar(classe) {
-  const lista = await new Parse.Query(classe).find();
+  const lista = await new Parse.Query(classe).descending("createdAt").limit(1000).find();
   return lista.map((o) => ({ id: o.id, ...o.attributes }));
 }
 

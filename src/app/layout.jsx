@@ -14,6 +14,7 @@ export default function RootLayout({ children }) {
         <Providers>
           <Navbar />
           <main>{children}</main>
+          <footer className="rodape">Biblioteca Livre: livros gratuitos para todos.</footer>
         </Providers>
       </body>
     </html>

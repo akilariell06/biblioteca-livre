@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "nome": "Antiguidade",
+   "periodo": "Até o século 5",
+   "descricao": "Obras de gregos e romanos, como Homero e Platão."
+  },
+  {
+   "nome": "Século 19",
+   "periodo": "1801 a 1900",
+   "descricao": "A era do romance realista e romântico."
+  },
+  {
+   "nome": "Início do século 20",
+   "periodo": "1901 a 1930",
+   "descricao": "Modernismo e grandes mudanças na literatura."
+  }
+ ]
+}

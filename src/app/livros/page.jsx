@@ -1,4 +1,5 @@
 "use client";
+import { useState } from "react";
 import Link from "next/link";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { excluir, listar } from "@/lib/api";
@@ -8,6 +9,7 @@ import LivroCard from "@/components/LivroCard";
 export default function Livros() {
   const user = useApp((s) => s.user);
   const queryClient = useQueryClient();
+  const [busca, setBusca] = useState("");
 
   const { data: livros = [], isLoading } = useQuery({
     queryKey: ["livros"],
@@ -19,13 +21,24 @@ export default function Livros() {
     onSuccess: () => queryClient.invalidateQueries({ queryKey: ["livros"] }),
   });
 
+  // Filtra pelo texto digitado (título ou autor)
+  const livrosFiltrados = livros.filter((livro) =>
+    `${livro.titulo} ${livro.autor}`.toLowerCase().includes(busca.toLowerCase())
+  );
+
   return (
     <div>
       <h1>Livros</h1>
+      <input
+        className="busca"
+        placeholder="Buscar por título ou autor..."
+        value={busca}
+        onChange={(e) => setBusca(e.target.value)}
+      />
       {user && <Link href="/livros/novo" className="botao">Novo livro</Link>}
       {isLoading && <p>Carregando...</p>}
       <div className="lista">
-        {livros.map((livro) => (
+        {livrosFiltrados.map((livro) => (
           <div key={livro.id}>
             <LivroCard livro={livro} />
             {user && (
@@ -37,6 +50,7 @@ export default function Livros() {
           </div>
         ))}
       </div>
+      {!isLoading && livrosFiltrados.length === 0 && <p>Nenhum livro encontrado.</p>}
     </div>
   );
 }

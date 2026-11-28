@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "nome": "Machado de Assis",
+   "nacionalidade": "Brasileira",
+   "nascimento": "1839 a 1908",
+   "bio": "Fundador da Academia Brasileira de Letras e autor de Dom Casmurro."
+  },
+  {
+   "nome": "José de Alencar",
+   "nacionalidade": "Brasileira",
+   "nascimento": "1829 a 1877",
+   "bio": "Principal nome do romantismo brasileiro, autor de Iracema e O Guarani."
+  },
+  {
+   "nome": "Jane Austen",
+   "nacionalidade": "Inglesa",
+   "nascimento": "1775 a 1817",
+   "bio": "Autora de Orgulho e Preconceito e Emma."
+  },
+  {
+   "nome": "Mark Twain",
+   "nacionalidade": "Americana",
+   "nascimento": "1835 a 1910",
+   "bio": "Criador de Tom Sawyer e Huckleberry Finn."
+  }
+ ]
+}
