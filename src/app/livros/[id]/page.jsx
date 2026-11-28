@@ -2,6 +2,7 @@
 import { useParams } from "next/navigation";
 import { useQuery } from "@tanstack/react-query";
 import { buscar } from "@/lib/api";
+import Capa from "@/components/Capa";
 
 export default function DetalheLivro() {
   const { id } = useParams();
@@ -14,7 +15,7 @@ export default function DetalheLivro() {
 
   return (
     <div>
-      {livro.capa && <img src={livro.capa} alt={`Capa de ${livro.titulo}`} className="capa" />}
+      <Capa livro={livro} />
       <h1>{livro.titulo}</h1>
       <p>Autor: {livro.autor}</p>
       <p>Categoria: {livro.categoria}</p>
