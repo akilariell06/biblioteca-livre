@@ -16,7 +16,7 @@ h1, h2 { color: #1f3a5f; }
 
 /* Lista e cards */
 .lista { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px; }
-.card { background: white; padding: 14px; border-radius: 10px; border: 1px solid #e1e5ea; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06); display: flex; flex-direction: column; gap: 4px; transition: transform 0.15s, box-shadow 0.15s; height: 100%; box-sizing: border-box; }
+.card { background: white; padding: 14px; border-radius: 10px; border: 1px solid #e1e5ea; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06); display: flex; flex-direction: column; gap: 4px; transition: transform 0.15s, box-shadow 0.15s; flex: 1; box-sizing: border-box; }
 .card:hover { transform: translateY(-4px); box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12); }
 .card h3 { margin: 6px 0 0; font-size: 17px; color: #1f3a5f; }
 .card p { margin: 0; font-size: 14px; color: #555; }
@@ -42,3 +42,10 @@ button:hover, .botao:hover { background: #206650; }
 .capa-texto { display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; gap: 8px; padding: 12px; box-sizing: border-box; color: white; }
 .capa-texto strong { font-size: 16px; }
 .capa-texto span { font-size: 12px; opacity: 0.85; }
+
+/* Item da lista com botões de editar e excluir */
+.item { display: flex; flex-direction: column; gap: 8px; }
+.acoes { display: flex; gap: 8px; }
+.acoes .botao, .acoes button { flex: 1; text-align: center; color: white; font-weight: normal; }
+.perigo { background: #b00020; }
+.perigo:hover { background: #8a0019; }

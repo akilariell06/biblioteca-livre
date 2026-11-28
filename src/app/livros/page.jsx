@@ -39,13 +39,13 @@ export default function Livros() {
       {isLoading && <p>Carregando...</p>}
       <div className="lista">
         {livrosFiltrados.map((livro) => (
-          <div key={livro.id}>
+          <div key={livro.id} className="item">
             <LivroCard livro={livro} />
             {user && (
-              <>
-                <Link href={`/livros/${livro.id}/editar`}>Editar</Link>{" "}
-                <button onClick={() => apagar.mutate(livro.id)}>Excluir</button>
-              </>
+              <div className="acoes">
+                <Link href={`/livros/${livro.id}/editar`} className="botao">Editar</Link>
+                <button className="perigo" onClick={() => apagar.mutate(livro.id)}>Excluir</button>
+              </div>
             )}
           </div>
         ))}
