@@ -37,3 +37,8 @@ button:hover, .botao:hover { background: #206650; }
 
 /* Rodapé */
 .rodape { text-align: center; padding: 20px; color: #666; border-top: 1px solid #dde2e7; }
+
+/* Capa gerada quando não há foto */
+.capa-texto { display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; gap: 8px; padding: 12px; box-sizing: border-box; color: white; }
+.capa-texto strong { font-size: 16px; }
+.capa-texto span { font-size: 12px; opacity: 0.85; }
