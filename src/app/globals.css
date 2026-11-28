@@ -1,0 +1,12 @@
+body { margin: 0; font-family: Arial, sans-serif; background: #f4f6f8; color: #222; }
+main { max-width: 900px; margin: 0 auto; padding: 20px; }
+.topo { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; background: #1f3a5f; padding: 14px 20px; }
+.topo a, .topo button { color: white; text-decoration: none; background: none; border: none; font-size: 16px; cursor: pointer; }
+h1 { color: #1f3a5f; }
+.lista { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+.card { background: white; padding: 16px; border-radius: 8px; border: 1px solid #ddd; }
+.card h3 { margin-top: 0; }
+form { display: flex; flex-direction: column; gap: 10px; max-width: 400px; }
+input, select { padding: 8px; font-size: 16px; border: 1px solid #ccc; border-radius: 4px; }
+button, .botao { background: #2a7f62; color: white; border: none; padding: 8px 14px; border-radius: 4px; font-size: 15px; cursor: pointer; text-decoration: none; display: inline-block; }
+.erro { color: #b00020; }
